@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/pinguine-linguine.png" alt="Pinguine Linguine" width="900">
+  <img src="https://raw.githubusercontent.com/Seij-Akashi/Pinguine-Linguine/dd4d1cf466e62c36345b953af9aafa59361f3da1/assets/pinguine-linguine.png" alt="Pinguine Linguine" width="900">
 </p>
 
 Офлайн-переводчик игрового чата для **WoW Forever 1.60.1**.
