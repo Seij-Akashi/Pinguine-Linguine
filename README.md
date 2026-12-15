@@ -1,4 +1,6 @@
-# Pinguine Linguine
+<p align="center">
+  <img src="./assets/pinguine-linguine.png" alt="Pinguine Linguine" width="900">
+</p>
 
 Офлайн-переводчик игрового чата для **WoW Forever 1.60.1**.
 
